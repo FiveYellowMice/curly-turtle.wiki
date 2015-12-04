@@ -1,0 +1,7 @@
+Welcome to the Curly Turtle wiki!
+
+If you are looking for English contents, I am sorry. But you can read the [https://github.com/FiveYellowMice/curly-turtle/blob/master/README.md README] which has pretty much information.
+
+<hr>
+
+欢迎来到 Curly Turtle 的 Wiki ！这里将会是一些说明文档的聚集地，并且教你一步一步地将 Curly Turtle 部署到你的服务器上。
