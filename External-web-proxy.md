@@ -1,0 +1,1 @@
+Start from v1.3.0, Curly Turtle has a feature to integrate itself to an external web proxy such as [Glype](https://www.glype.com/). In case you can not visit a search result directly, you can conveniently visit it through the external proxy.
