@@ -31,3 +31,9 @@ You can also run multiple instances of Curly Turtle with different configuration
 Run `systemctl status curly-turtle@nameofconfig` to see the status of corresponding Curly-Turtle instance. And use `systemctl stop curly-turtle@nameofconfig` to stop it.
 
 To start Curly Turtle every time the operating system boots, run `systemctl enable curly-turtle@nameofconfig` as root. To cancel this, run `systemctl disable curly-turtle@nameofconfig`.
+
+To see the log, run `journalctl -u curly-turtle@nameofconfig`.
+
+------------
+
+If you are not using systemd, ~~hurry up and switch to systemd~~ you can use `nohup curly-turtle > /dev/null &` to make it run on background, and stop it by killing the process.
